@@ -58,6 +58,7 @@
             border-radius: 10px;
             display: flex;
             padding: 5px;
+            flex-flow: wrap;
 
             & span {
                 width: 30px;
@@ -89,6 +90,38 @@
 
             & span:nth-child(3) {
                 align-self: flex-end;
+            }
+        }
+
+        .dado4 {
+            justify-content: space-between;
+            align-content: space-between;
+
+            & span:nth-child(odd) {
+                margin-right: 60px;
+            }
+        }
+
+        .dado5 {
+            justify-content: space-between;
+            align-content: space-between;
+
+            & span:nth-child(1),
+            & span:nth-child(4) {
+                margin-right: 60px;
+            }
+
+            & span:nth-child(3) {
+                margin: 0 60px;
+            }
+        }
+
+        .dado6 {
+            justify-content: space-between;
+            align-content: space-between;
+
+            & span:nth-child(odd) {
+                margin-right: 60px;
             }
         }
     </style>
