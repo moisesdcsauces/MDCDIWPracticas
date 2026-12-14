@@ -7,33 +7,118 @@
     <title>Practica 2.8.3b - MOI</title>
     <style>
         * {
-            font-family: sans-serif;
             box-sizing: border-box;
-            background-color: grey;
+            font-family: sans-serif;
+            margin: 0;
         }
-        .card{
+
+        img {
+            max-width: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        .container {
+            width: 600px;
+            height: 600px;
+            background: #ccc;
+            padding: 20px;
+        }
+
+        .card {
+            position: relative;
             width: 300px;
-            height: auto;
-        }
-        img{
-            width: 100%;
-            height: 200px;
+            height: 380px;
+            display: flex;
+            flex-flow: column;
+            border-radius: 10px;
+            overflow: hidden;
+            background: white;
+
+            .image {
+                width: 100%;
+                height: 200px;
+            }
+
+            .badge {
+                background: linear-gradient(130deg, #d24141, #ec8686);
+                color: white;
+                font-weight: 900;
+                font-family: Arial, black, sans-serif;
+                width: 130px;
+                padding: 8px;
+                border-radius: 99px;
+                translate: 165px -190px;
+            }
+
+            .text {
+                display: flex;
+                flex: 50%;
+                padding: 10px;
+                flex-flow: column;
+                justify-content: space-around;
+
+                & .price {
+                    font-weight: 900;
+                    font-size: 1.9rem;
+                    color: green;
+                }
+
+                .botons {
+                    display: flex;
+                    justify-content: space-between;
+                    gap: 20px;
+
+                    & button {
+                        flex: 1;
+                        height: 32px;
+                        border: none;
+                        border-radius: 8px;
+
+                        &.buy {
+                            background: #4484e5;
+
+                            &:hover {
+                                background: #88b9ff;
+                            }
+                        }
+
+                        &.detail {
+                            background: #e1e6ea;
+
+                            &:hover {
+                                background: #b4bec3;
+                            }
+
+                        }
+                    }
+                }
+            }
         }
     </style>
 </head>
 
 <body>
     <div class="container">
-        <article class="card">
-            <p>¡Nuevo! -20%</p>
-            <img src="/images/auriculares.jpg" alt="auriculares-negros" class="card-img">
-            <br>
-            <h3>Auriculares Inalámbricos Pro</h3>
-            <span>129.99€</span>
-            <button class="btComprar">Comprar</button>
-            <button class="btDetalles">Detalles</button>
-        </article>
+        <div class="card">
+            <div class="image">
+                <img src="/images/auriculares.jpg" alt="">
+            </div>
 
+            <div class="badge">
+                ¡Nuevo! -20%
+            </div>
+
+            <div class="text">
+                <h3>Auriculares Inalámbricos Pro</h3>
+                <p class="price">129.00€</p>
+
+                <div class="botons">
+                    <button class="buy">Comprar</button>
+                    <button class="detail">Detalles</button>
+                </div>
+            </div>
+        </div>
     </div>
 </body>
 
