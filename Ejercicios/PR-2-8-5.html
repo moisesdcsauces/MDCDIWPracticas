@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica 2.8.5 - MOI</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: sans-serif;
+            margin: 0;
+        }
+
+        .container {
+            width: 100vw;
+            height: 100vh;
+        }
+
+        nav {
+            width: 100%;
+            height: 64px;
+            background: #5d5b87;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            & a {
+                flex: 1;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-decoration: none;
+                color: white;
+                font-weight: 900;
+                font-size: 1.2rem;
+
+                &:hover {
+                    background: #98ceeb;
+                }
+            }
+        }
+
+        @media (min-width: 769px) {
+            nav {
+                justify-content: flex-end;
+
+                & a:nth-child(1) {
+                    flex: 5;
+                    justify-content: flex-start;
+                }
+            }
+        }
+
+        @media (min-width: 577px) and (max-width: 768px) {
+            nav {
+                & a:nth-child(1) {
+                    display: none;
+                }
+            }
+
+        }
+
+        @media (max-width: 576px) {
+            nav {
+                flex-flow: column;
+                height: 320px;
+                padding: 0;
+
+                & a {
+                    width: 100%;
+                    border-bottom: 1px solid gainsboro;
+                    &:nth-child(1) {
+                        order: 5;
+                    }
+                }
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <nav>
+            <a href="#">&#9883;</a>
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </div>
+</body>
+
+</html>
