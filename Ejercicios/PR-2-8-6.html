@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica 2.8.6 - Moi</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            font-family: sans-serif;
+            margin: 0;
+        }
+
+        .wrapper{
+            width: 100%;
+            height: 100vh;
+            background: lightgray;
+            padding: 10px;
+        }
+
+        .tabla1, .tabla2{
+            margin: 10px;
+            display: flex;
+            flex-flow: wrap;
+            border: 0.5px solid black;
+        }
+
+        .tabla1 article{
+            flex: 0 1 25%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 1px solid black;
+            padding: 30px;
+            &:nth-child(-n + 4){
+                background: purple;
+                color: white;
+            }
+            &:nth-child(n + 5):nth-child(odd){
+                background: cyan;
+                color: black;
+            }
+            &:nth-child(n + 5):nth-child(even){
+                background: chocolate;
+                color: black;
+            }
+        }
+
+        .tabla2 article{
+            flex: 0 1 25%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+            border: 1px solid black;
+            &:nth-child(-n + 4){
+                background: greenyellow;
+                color: black;
+            }
+            &:nth-child(n + 5):nth-child(-n + 7){
+                background: khaki;
+                color: black;
+                &:nth-child(6){
+                    flex: 50%;
+                }
+            }
+            &:nth-child(n + 8):nth-child(-n + 12){
+                background: cyan;
+                color: black;
+                &:nth-child(n + 9):nth-child(-n + 11){
+                    flex: 16.6666666667%;
+                }
+            }
+            &:nth-child(n + 13):nth-child(-n + 20){
+                background: chocolate;
+                flex: 5%;
+                color: black;
+                &:nth-child(n + 19){
+                    flex: 12.5%;
+                }
+                &:nth-child(18){
+                    flex: 50%;
+                }
+            }
+            &:nth-child(n + 21){
+                background: #c02ddc;
+                color: white;
+                flex: 5%;
+                &:nth-child(25){
+                    flex: 10%;
+                }
+                &:nth-child(26){
+                    flex: 40%;
+                }
+                &:nth-child(27){
+                    flex: 15%;
+                }
+                &:nth-child(28){
+                    flex: 15%;
+                }
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <h2>Tabla 1</h2>
+        <div class="tabla1">
+            <article>1</article>
+            <article>2</article>
+            <article>3</article>
+            <article>4</article>
+            <article>5</article>
+            <article>6</article>
+            <article>7</article>
+            <article>8</article>
+            <article>9</article>
+            <article>10</article>
+            <article>11</article>
+            <article>12</article>
+            <article>13</article>
+            <article>14</article>
+            <article>15</article>
+            <article>16</article>
+        </div>
+        <br>
+        <!-- ********************************* -->
+
+        <h2>Tabla 2</h2>
+        <div class="tabla2">
+            <article>1</article>
+            <article>2</article>
+            <article>3</article>
+            <article>4</article>
+            <article>5</article>
+            <article>6</article>
+            <article>7</article>
+            <article>8</article>
+            <article>9</article>
+            <article>10</article>
+            <article>11</article>
+            <article>12</article>
+            <article>13</article>
+            <article>14</article>
+            <article>15</article>
+            <article>16</article>
+            <article>17</article>
+            <article>18</article>
+            <article>19</article>
+            <article>20</article>
+            <article>21</article>
+            <article>22</article>
+            <article>23</article>
+            <article>24</article>
+            <article>25</article>
+            <article>26</article>
+            <article>27</article>
+            <article>28</article>
+        </div>
+    </div>
+</body>
+</html>
