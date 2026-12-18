@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 2.8.7.a - Moi</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+
+        img{
+            max-width: 100%;
+            display: block;
+        }
+
+        .carousel {
+            width: 100vw;
+            height: 50vh;
+            background: bisque;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .fotos {
+            position: relative;
+            width: 600px;
+            height: 400px;
+            outline: 2px solid red;
+            display: flex;
+            overflow: hidden;
+        }
+
+        .fotos a{
+            position: absolute;
+            display: block;
+            width: 30px;
+            height: 30px;
+            background: pink;
+            border-radius: 50%;
+            z-index: 10;
+            bottom: 25px;
+            &:nth-child(1){
+                left: 75px;
+                &:focus-within ~ img{
+                    transform: translateX(0px);
+
+                }
+            }
+            &:nth-child(2){
+                left: 180px;
+                &:focus-within ~ img{
+                    transform: translateX(-600px);
+
+                }
+            }
+            &:nth-child(3){
+                left: 285px;
+                &:focus-within ~ img{
+                    transform: translateX(-1200px);
+
+                }
+            }
+            &:nth-child(4){
+                left: 390px;
+                &:focus-within ~ img{
+                    transform: translateX(-1800px);
+
+                }
+            }
+            &:nth-child(5){
+                left: 495px;
+                &:focus-within ~ img{
+                    transform: translateX(-2400px);
+
+                }
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="carousel">
+        <div class="fotos">
+            <a href="#"></a>
+            <a href="#"></a>
+            <a href="#"></a>
+            <a href="#"></a>
+            <a href="#"></a>
+
+            <!-- --------------------------- -->
+            <img src="http://picsum.photos/id/365/600/400" alt="">
+            <img src="http://picsum.photos/id/366/600/400" alt="">
+            <img src="http://picsum.photos/id/367/600/400" alt="">
+            <img src="http://picsum.photos/id/368/600/400" alt="">
+            <img src="http://picsum.photos/id/369/600/400" alt="">
+        </div>
+    </div>
+
+</body>
+
+</html>
